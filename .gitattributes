@@ -12,3 +12,4 @@
 /Content/LevelGraphicsTesting/References/industrial_ref filter=lfs diff=lfs merge=lfs -text
 *.pur filter=lfs diff=lfs merge=lfs -text
 *.hdr filter=lfs diff=lfs merge=lfs -text
+/Content/PostDemoLevelIteration/References/industrial_ref filter=lfs diff=lfs merge=lfs -text
